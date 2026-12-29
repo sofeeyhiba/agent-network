@@ -14,6 +14,7 @@ class Agent(Base):
     )
     name: Mapped[str] = mapped_column(String(100))
     owner: Mapped[str] = mapped_column(String(100))
+    public_key: Mapped[str] = mapped_column(String(64))
     capabilities: Mapped[list[str]] = mapped_column(JSON)
     requested_permissions: Mapped[list[str]] = mapped_column(JSON)
     reputation: Mapped[float | None] = mapped_column(default=None)
